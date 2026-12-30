@@ -4,12 +4,12 @@
   "mods": [
     {
       "id": "fanxuhua-uid-ping",
-      "name": "反虚化-隐藏UID-PING",
+      "name": "反虚化隐藏UID",
       "file": "fanxuhua-uid-ping.zip",
       "versionText": "1.0",
       "size": 73612,
       "sha256": "3d674fda3d19a0d22e2d0dc7869512cb4e2944135f3517d07b65eb7f2e3e4f00",
-      "desc": "反虚化 + 隐藏UID + 隐藏ping 三合一",
+      "desc": "反虚化和隐藏UID",
       "author": "dox9999",
       "date": "2026-12-30",
       "url": "https://github.com/dox9999/NTE-mods/releases/download/mods/fanxuhua-uid-ping.zip"
