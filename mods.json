@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T20:39:25+08:00",
+  "updatedAt": "2027-01-02T20:59:44.920Z",
   "mods": [
     {
       "id": "fanxuhua-uid-ping",
@@ -13,6 +13,18 @@
       "author": "dox9999",
       "date": "2026-12-30",
       "url": "https://github.com/dox9999/NTE-mods/releases/download/mods/fanxuhua-uid-ping.zip"
+    },
+    {
+      "id": "2b",
+      "name": "达芙蒂尔改2b",
+      "file": "2b.zip",
+      "versionText": "1.0",
+      "size": 6836289,
+      "sha256": "b2e50114933d96d699d47ce89c1b943e75c58bed9148cc06216e8892c7fe084c",
+      "desc": "达芙蒂尔改2b",
+      "author": "笙黎",
+      "date": "2027-01-02",
+      "url": "https://github.com/dox9999/NTE-mods/raw/main/zips/2b.zip"
     }
   ]
 }
